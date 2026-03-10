@@ -7,4 +7,13 @@
   if no number was provided or if the value provided wasn't a number, return False.
 '''
 def fizz_buzz(num):
-  return
+  if not isinstance(num, (int, float)):
+    return False
+  if num % 3 == 0 and num % 5 == 0:
+    return 'fizzbuzz'
+  elif num % 3 == 0:
+    return 'fizz'
+  elif num % 5 == 0:
+    return 'buzz'
+  else:
+    return num
